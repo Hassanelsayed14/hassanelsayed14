@@ -53,4 +53,4 @@ WhatWeb, Wappalyzer, WafW00F, Nikto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hassan%20Elsayed-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hassan-elsayed-5a7098275)
 
-[![Medium](https://img.shields.io/badge/Medium-Writeups-black?style=for-the-badge&logo=medium)](https://medium.com/@hassanelsayed30)
+[![DEV](https://img.shields.io/badge/DEV-Articles-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/hassanelsayed30)
