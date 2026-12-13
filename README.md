@@ -2,8 +2,9 @@
 
 🎓 Cybersecurity Student — Faculty of Artificial Intelligence, Delta University
 
-🧪 QA Engineer — Manual & API Testing | Web Security Background
+🧪 QA Engineer — Manual & API Testing | Web Security (eJPTv2, eWPTX, CWES)
 
+---
 ## 🧠 About Me
 
 I'm a QA engineer in training. I write test scenarios and test cases, report defects, and test REST APIs with Postman: requests, environments, variables and assertions, on the Reqres and Trello APIs. My work is in the [manual-software-testing](https://github.com/Hassanelsayed14/manual-software-testing) repository.
