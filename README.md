@@ -1,14 +1,14 @@
 # Hi, I'm Hassan Elsayed 👋
 
-🎓 Cybersecurity Student — Faculty of Artificial Intelligence, Delta University  
-🔍 Bug Bounty Hunter | Web Application Security Researcher
+🎓 Cybersecurity Student — Faculty of Artificial Intelligence, Delta University
 
----
+🧪 QA Engineer — Manual & API Testing | Web Security Background
 
 ## 🧠 About Me
 
-I'm a passionate cybersecurity student focused on web application security and ethical hacking.  
-I actively hunt for vulnerabilities on bug bounty platforms and apply what I learn in real-world targets.
+I'm a QA engineer in training. I write test scenarios and test cases, report defects, and test REST APIs with Postman: requests, environments, variables and assertions, on the Reqres and Trello APIs. My work is in the [manual-software-testing](https://github.com/Hassanelsayed14/manual-software-testing) repository.
+
+I started in web application security, so I also know how web apps get attacked: OWASP Top 10, authentication, access control and bug bounty. That helps me find the problems a normal test pass can miss.
 
 ---
 
