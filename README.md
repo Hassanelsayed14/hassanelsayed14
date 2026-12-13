@@ -5,6 +5,7 @@
 🧪 QA Engineer — Manual & API Testing | Web Security (eJPTv2, eWPTX, CWES)
 
 ---
+
 ## 🧠 About Me
 
 I'm a QA engineer in training. I write test scenarios and test cases, report defects, and test REST APIs with Postman: requests, environments, variables and assertions, on the Reqres and Trello APIs. My work is in the [manual-software-testing](https://github.com/Hassanelsayed14/manual-software-testing) repository.
@@ -15,21 +16,29 @@ I started in web application security, so I also know how web apps get attacked:
 
 ## 🛠️ Skills & Tools
 
+### QA & Testing
+
+- Manual Testing: test scenarios, test cases (positive and negative), defect reporting
+- API Testing: Postman (requests, environments, variables, assertions), REST
+- Test Management: Jira, Zephyr Scale, Trello, Excel
+
+### Security
+
 **Vulnerability Testing**
-- SQLi, XSS , Command Injection, Broken Authentication ,SSRF, SSTL ,SSL ,XSLT
-- CSRF, CORS Misconfiguration, Path Traversal, XXE , Access Control Vulnerabilities
+- SQLi, XSS, Command Injection, Broken Authentication, SSRF, SSTI, SSL, XSLT
+- CSRF, CORS Misconfiguration, Path Traversal, XXE, Access Control Vulnerabilities
 - Information Disclosure, Business Logic Vulnerabilities, Race Conditions, API Testing
 
-### Reconnaissance & OSINT
+**Reconnaissance & OSINT**
 Subfinder, Assetfinder, Amass, HTTPX, GAU, Katana, ParamSpider, Whois, Dig, DNSenum, Gobuster, FFUF, Hunter.how, crt.sh
 
-### Security Testing & Scanning
+**Security Testing & Scanning**
 Burp Suite, Nuclei, Dalfox, XSStrike, SQLMap, Mantra
 
-### Authentication Testing
+**Authentication Testing**
 Hydra, Medusa, CUPP, Username Anarchy
 
-### Fingerprinting
+**Fingerprinting**
 WhatWeb, Wappalyzer, WafW00F, Nikto
 
 ---
@@ -44,9 +53,9 @@ WhatWeb, Wappalyzer, WafW00F, Nikto
 
 ## 📚 Currently
 
-- 🔭 Working on bug bounty programs (HackerOne)
-- 🌱 Deepening skills in advanced web exploitation & WAF bypass
-- 🎓 Studying Ethical Hacking & Digital Forensics
+- 🧪 Building my QA portfolio: test scenarios, test cases and defect reports
+- 🔌 Practicing API testing with Postman on the Trello API
+- 🔭 Keeping my web security skills sharp with bug bounty on HackerOne
 
 ---
 
